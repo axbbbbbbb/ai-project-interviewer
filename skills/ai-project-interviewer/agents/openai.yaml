@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 项目面试官"
+  short_description: "根据源码和项目文档模拟技术面试，逐题追问、评分并生成复习题库"
+  default_prompt: "使用 $ai-project-interviewer 阅读当前项目，按 AI 应用开发实习岗位模拟面试，每次只问一道题，最后再评分。"
